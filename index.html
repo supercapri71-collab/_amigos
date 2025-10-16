@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <h1 class="titulo"> AMIGOS Y FAMILIARES DE MOISES BAEZ </h1>
+    <script src="utilitarios.js"></script>
+    <script src="orden.js"></script>
+    <link rel="stylesheet" href="orden.css" />
+</head>
+
+<body>
+
+    <body onload="empleado()">
+        <div id="divEmpleado">
+            <div class="principal">
+                <div class="area">
+                    <div class="ingresoDatos">
+                        <div class="ingresoDatos">
+                            <div class="tituloCampo">
+                                NOMBRE
+                            </div>
+                            <div>
+                                <input type="text" class="cajaTexto" id="txtNombre" />
+                                <div class="error" id="lblErrorNombre"></div>
+                            </div>
+                        </div>
+                        <div class="ingresoDatos">
+                            <div class="tituloCampo">
+                                EDAD
+                            </div>
+                            <div>
+                                <input type="text" class="cajaTexto" id="txtEdad" />
+                                <div class="error" id="lblErrorEdad"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="botones">
+                        <div class="contenedorBoton">
+                            <input type="button" value="NUEVO" class="estiloBoton" id="btnNuevo"
+                                onclick="ejecutaNuevo();" />
+                        </div>
+                        <div class="contenedorBoton">
+                            <input type="button" value="GUARDAR" class="estiloBoton" id="btnGuardar"
+                                onclick="guardaCambios();" />
+                        </div>
+                        <div class="contenedorBoton">
+                            <input type="button" value="ENCONTRAR MAYOR" class="estiloBoton" onclick="buscarMayor()"
+                                ; />
+                        </div>
+
+                    </div>
+                    
+                    <div id="tablaAmigos"="areaTabla">
+                    </div>
+
+                </div>
+                <div class="logoEscuela">
+                        <img src="./imagenes/logoKrakeDev.png" width="37%" />
+                    </div>
+            </div>
+        </div>
+
+        <div class="ingresoDatos">
+            <div class="tituloCampo">
+                M E N O R :
+            </div>
+            <div>
+                <h2 class="resultado" id="nomMayor" />
+            </div>
+            <h2 class="resultado" id="txtMayor" />
+        </div>
+        </div>
+        <div class="ingresoDatos">
+            <div class="tituloCampo">
+                M A Y O R :
+            </div>
+            <div>
+                <h2 class="resultado" id="nomMenor" />
+            </div>
+            <h2 class="resultado" id="txtMenor" />
+        </div>
+        </div>
+
+
+
+        </div>
+
+    </body>
+
+</html>
